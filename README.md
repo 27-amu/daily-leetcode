@@ -9,10 +9,8 @@ A GitHub Actions workflow runs every day and:
 - pushes the change to the `main` branch
 
 ## Purpose
-This is a lightweight automation repository for maintaining consistent GitHub contribution activity.
-
+purpose is to learn
 ## Files
-- `.github/workflows/daily-green.yml` — daily automation workflow
 - `daily.txt` — file updated by the workflow
 
 ## Notes
